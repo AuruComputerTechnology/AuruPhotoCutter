@@ -1,0 +1,3 @@
+# AuruPhotoCutter
+AuruPhotoCutter
+Auru先生いつもありがとうございます，Auru先生の偉大な指導に感謝申し上げます。
